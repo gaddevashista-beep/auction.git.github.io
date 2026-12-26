@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { RoomSnapshot } from "@/lib/auction";
-import type { PlayerMap } from "./RoomClient";
+import type { PlayerMap } from "./room/RoomClient";
 import { TimerRing } from "./TimerRing";
 import { TeamBadge } from "@/components/TeamBadge";
 import { SquadList } from "./SquadList";

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useMemo } from "react";
 import type { RoomSnapshot } from "@/lib/auction";
-import type { PlayerMap } from "./RoomClient";
+import type { PlayerMap } from "./room/RoomClient";
 import { TeamBadge } from "@/components/TeamBadge";
 import { SquadList } from "./SquadList";
 import { formatMoney, getTeam, PURSE_LAKH } from "@/lib/constants";

@@ -4,9 +4,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import type { PlayerDTO, RoomSnapshot } from "@/lib/auction";
 import { useIdentity } from "@/lib/identity";
-import { Lobby } from "./Lobby";
-import { AuctionBoard } from "./AuctionBoard";
-import { Results } from "./Results";
+import { Lobby } from "../Lobby";
+import { AuctionBoard } from "../AuctionBoard";
+import { Results } from "../Results";
 
 export type PlayerMap = Map<number, PlayerDTO>;
 

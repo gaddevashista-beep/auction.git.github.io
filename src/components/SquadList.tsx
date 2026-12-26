@@ -1,7 +1,7 @@
 "use client";
 
 import type { SoldRecord } from "@/lib/auction";
-import type { PlayerMap } from "./RoomClient";
+import type { PlayerMap } from "./room/RoomClient";
 import { formatMoney, PURSE_LAKH, ROLE_LABEL, ROLE_ORDER } from "@/lib/constants";
 
 export function SquadList({
